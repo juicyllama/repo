@@ -3,7 +3,7 @@ import { config as baseConfig } from './base.js'
 
 // SWC compiles each file on its own and does not type-check. Run `tsc --noEmit` for types.
 // Legacy decorators with metadata keep NestJS and TypeORM dependency injection working.
-export const nestSwcTransform = [
+export const nestSwcTransform: [string, unknown] = [
 	'@swc/jest',
 	{
 		jsc: {
@@ -14,7 +14,7 @@ export const nestSwcTransform = [
 		},
 		sourceMaps: 'inline',
 	},
-] as const
+]
 
 export const nestConfig = {
 	...baseConfig,
