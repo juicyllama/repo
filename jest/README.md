@@ -18,7 +18,7 @@ const { config } = require('@juicyllama/repo/jest-config')
 module.exports = config
 ```
 
-NestJS config (requires `ts-jest`):
+NestJS config (compiles with `@swc/jest`, which is bundled; it does not type-check, so run `tsc --noEmit` for types):
 
 ```js
 const { nestConfig } = require('@juicyllama/repo/jest-config/nest')
